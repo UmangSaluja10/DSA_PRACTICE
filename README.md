@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0128-longest-consecutive-sequence) |
 | [0162-find-peak-element](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0162-find-peak-element) |
 | [0239-sliding-window-maximum](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0239-sliding-window-maximum) |
+| [0322-coin-change](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0347-top-k-frequent-elements) |
 | [0410-split-array-largest-sum](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0410-split-array-largest-sum) |
 | [0496-next-greater-element-i](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0496-next-greater-element-i) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0410-split-array-largest-sum) |
 ## Greedy
 |  |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0322-coin-change](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0322-coin-change) |
 ## Binary Tree
 |  |
 | ------- |
@@ -229,4 +232,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
