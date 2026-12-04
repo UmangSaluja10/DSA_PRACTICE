@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0076-minimum-window-substring) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/3498-reverse-degree-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
@@ -240,4 +241,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0322-coin-change) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
