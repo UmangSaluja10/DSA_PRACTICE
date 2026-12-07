@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0076-minimum-window-substring) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/3884-first-matching-character-from-both-ends) |
@@ -174,10 +175,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0410-split-array-largest-sum) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Greedy
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0410-split-array-largest-sum) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Tree
 |  |
 | ------- |
