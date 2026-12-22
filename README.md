@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/3364-minimum-positive-sum-subarray) |
 ## Hash Table
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0076-minimum-window-substring) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/3498-reverse-degree-of-a-string) |
@@ -247,5 +249,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
