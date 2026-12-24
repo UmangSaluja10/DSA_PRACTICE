@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0069-sqrtx) |
+| [0319-bulb-switcher](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0319-bulb-switcher) |
 | [3360-stone-removal-game](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/3360-stone-removal-game) |
 ## Newton's Method
 |  |
@@ -251,4 +252,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/3884-first-matching-character-from-both-ends) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/UmangSaluja10/DSA_PRACTICE/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
